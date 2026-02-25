@@ -1,3 +1,5 @@
-<span style="background-color: black; color: white; padding: 2px 4px; border-radius: 4px;">Texto com fundo preto</span>
-
-
+</head>
+<body>
+    <h1>Sejam bem vindos!</h1>
+    <p>Me chamo Paulo e estou migrando para área de TI.</p>
+</body>
